@@ -8,6 +8,8 @@ LLama2的模型是需要注册账号后，才能获取，在官网上操作或�
 ## LLama.cpp
 * [仓库地址](https://github.com/ggerganov/llama.cpp)
 * [Macbook上本地安装教程]( https://www.youtube.com/watch?v=TsVZJbnnaSs&t=464s)
+* [数据集合微调模型-Finetune](https://github.com/ggerganov/llama.cpp/tree/master/examples/finetune)
+* [纯文本数据训练模型-Train](https://github.com/ggerganov/llama.cpp/blob/master/examples/train-text-from-scratch/README.md)
 
 
 ## 中文LLama

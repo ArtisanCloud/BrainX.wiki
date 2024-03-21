@@ -11,8 +11,20 @@
 
 # AI学习资料
 
+## 自然语言类目
+
 * [LLama2](https://github.com/ArtisanCloud/BrainX/wiki/LLama2)
 
 * [LLamaIndex](https://github.com/ArtisanCloud/BrainX/wiki/LLamaIndex)
 
 * [OLLama](https://github.com/ArtisanCloud/BrainX/wiki/OLLama)
+
+
+## 视觉智能类目
+
+* [数字人](https://github.com/ArtisanCloud/BrainX/wiki/DigitalHuman)
+
+## 模型
+
+* [CLIP](https://huggingface.co/docs/transformers/model_doc/clip)
+* [SigLIP](https://huggingface.co/docs/transformers/model_doc/clip)
