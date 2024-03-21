@@ -24,8 +24,9 @@
 
 * [数字人](https://github.com/ArtisanCloud/BrainX/wiki/DigitalHuman)
 
-## 模型
+## 多模态大模型
 
+* [系列解读](https://zhuanlan.zhihu.com/p/653902791)
 * [CLIP](https://github.com/ArtisanCloud/BrainX/wiki/CLIP)
 * [SigLIP](https://github.com/ArtisanCloud/BrainX/wiki/SigLIP)
 
