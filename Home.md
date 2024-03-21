@@ -1,10 +1,10 @@
 # BrainX首页介绍
 
-[项目说明文档](https://github.com/ArtisanCloud/BrainX/wiki/项目说明文档)
+[项目说明文档](https://github.com/ArtisanCloud/BrainX/wiki/framework/项目说明文档)
 
 # 技术文档
 
-[整体架构技术栈及参考资料](https://github.com/ArtisanCloud/BrainX/wiki/整体架构技术栈及参考资料)
+[整体架构技术栈及参考资料](https://github.com/ArtisanCloud/BrainX/wiki/framework/整体架构技术栈及参考资料)
 
 
 
@@ -13,18 +13,23 @@
 
 ## 自然语言类目
 
-* [LLama2](https://github.com/ArtisanCloud/BrainX/wiki/LLama2)
+* [LLama2](https://github.com/ArtisanCloud/BrainX/wiki/model/LLama2)
 
-* [LLamaIndex](https://github.com/ArtisanCloud/BrainX/wiki/LLamaIndex)
+* [LLamaIndex](https://github.com/ArtisanCloud/BrainX/wiki/framework/LLamaIndex)
 
-* [OLLama](https://github.com/ArtisanCloud/BrainX/wiki/OLLama)
+* [OLLama](https://github.com/ArtisanCloud/BrainX/wiki/library/OLLama)
 
 
 ## 视觉智能类目
 
-* [数字人](https://github.com/ArtisanCloud/BrainX/wiki/DigitalHuman)
+* [数字人](https://github.com/ArtisanCloud/BrainX/wiki/solution/DigitalHuman)
 
 ## 模型
 
-* [CLIP](https://huggingface.co/docs/transformers/model_doc/clip)
-* [SigLIP](https://huggingface.co/docs/transformers/model_doc/clip)
+* [CLIP](https://github.com/ArtisanCloud/BrainX/wiki/model/CLIP)
+* [SigLIP](https://github.com/ArtisanCloud/BrainX/wiki/model/SigLIP)
+
+
+## 算法
+* [Image-Text Matching](https://github.com/ArtisanCloud/BrainX/wiki/algorithm/ImageTextMatch)
+
