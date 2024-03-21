@@ -26,5 +26,10 @@
 
 ## 模型
 
-* [CLIP](https://huggingface.co/docs/transformers/model_doc/clip)
-* [SigLIP](https://huggingface.co/docs/transformers/model_doc/clip)
+* [CLIP](https://github.com/ArtisanCloud/BrainX/wiki/CLIP)
+* [SigLIP](https://github.com/ArtisanCloud/BrainX/wiki/SigLIP)
+
+
+## 算法
+* [Image-Text Matching](https://github.com/ArtisanCloud/BrainX/wiki/ImageTextMatch)
+
