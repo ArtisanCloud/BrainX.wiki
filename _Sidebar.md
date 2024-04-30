@@ -2,6 +2,14 @@
 
 [项目说明文档](https://github.com/ArtisanCloud/BrainX/wiki/项目说明文档)
 
+[本地开发安装使用](https://github.com/ArtisanCloud/BrainX/wiki/本地开发安装使用)
+
+[服务器Ubuntu环境安装](https://github.com/ArtisanCloud/BrainX/wiki/服务器Ubuntu环境安装)
+
+[docker安装部署](https://github.com/ArtisanCloud/BrainX/wiki/docker安装部署)
+
+[QA](https://github.com/ArtisanCloud/BrainX/wiki/qa.md)
+
 # 技术文档
 
 [整体架构技术栈及参考资料](https://github.com/ArtisanCloud/BrainX/wiki/整体架构技术栈及参考资料)
