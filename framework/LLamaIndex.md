@@ -6,3 +6,42 @@
 
 * [Multimodal Ollama Cookbook](https://docs.llamaindex.ai/en/stable/examples/multi_modal/ollama_cookbook/)
 
+
+## Document and Node
+* [Documents / Nodes](https://docs.llamaindex.ai/en/stable/module_guides/loading/documents_and_nodes/)
+
+A Document is a generic container around any data source - for instance, a PDF, an API output, or retrieved data from a database.   
+
+A Node represents a "chunk" of a source Document, whether that is a text chunk, an image, or other. Similar to Documents, they contain metadata and relationship information with other nodes.
+
+Nodes are a first-class citizen in LlamaIndex. 
+
+* [Document Management CRUD](https://docs.llamaindex.ai/en/stable/module_guides/indexing/document_management/)
+
+
+## Storing
+
+
+* Document Store: raw documents and metadata  
+* Index Store: indexed data for efficient querying  
+* Vector Store: dense vector representations for similarity searches and vector-based operations
+
+* [Vector Stores](https://docs.llamaindex.ai/en/stable/module_guides/storing/vector_stores/)
+
+    * [Postgres Vector Store](https://docs.llamaindex.ai/en/stable/examples/vector_stores/postgres/)
+
+* [Document Stores](https://docs.llamaindex.ai/en/stable/module_guides/storing/docstores/)
+    * [Redis Document Store](https://docs.llamaindex.ai/en/stable/module_guides/storing/docstores/)
+
+* [Index Stores](https://docs.llamaindex.ai/en/stable/module_guides/storing/index_stores/)
+
+
+* [Chat Stores](https://docs.llamaindex.ai/en/stable/module_guides/storing/chat_stores/)
+
+* [Key-Value Stores](https://docs.llamaindex.ai/en/stable/module_guides/storing/kv_stores/)
+
+
+## Querying
+
+* [Retrieve](https://docs.llamaindex.ai/en/stable/module_guides/querying/retriever/)
+
