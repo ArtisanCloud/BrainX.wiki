@@ -37,6 +37,8 @@ rm -rf ~/miniconda3/miniconda.sh
 当conda安装完后，初始化一下
 
 ```
+echo $SHELL
+
 # shell为bash
 ~/miniconda3/bin/conda init bash
 

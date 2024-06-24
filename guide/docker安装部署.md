@@ -2,7 +2,7 @@
 
 
 ## [选项] 如果是linux系统
-[建议先独立创建一个用户](https://github.com/ArtisanCloud/BrainX/wiki/guide/服务器Ubuntu环境安装)，比如brainx
+[建议先独立创建一个用户](https://github.com/ArtisanCloud/BrainX/wiki/服务器Ubuntu环境安装)，比如brainx
 
 
 ## docker启动包
@@ -116,6 +116,9 @@ docker-compose up gateway -d
 ```
 # 进入你的二开项目路径
 cd /BrainX
+
+# 确保你的虚拟环境，是和你开发的环境下，比如brainx
+conda activate brainx
 
 # 编译所有镜像
 make docker-buildx
