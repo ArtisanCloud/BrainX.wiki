@@ -1,9 +1,93 @@
 # Docker部署
 
+# 请确保你的服务器能够访问到Docker服务器，否则后面的流程走不通
+
+## 安装Docker
+
+```bash
+sudo apt install docker.io docker-compose
+
+agisvr:~/workspace$ docker --version 
+Docker version 24.0.7, build 24.0.7-0ubuntu2~20.04.1
+agisvr:~/workspace$ docker-compose --version
+docker-compose version 1.25.0, build unknown
+
+```
+
+## 手动安装docker-compose
+```bash
+# 如果docker-compose 版本低了
+# 可以删除低版本
+sudo apt-get remove docker-compose
+
+# 手动安装
+# 获取最新的版本号并将其赋值给 DOCKER_COMPOSE_VERSION 环境变量：
+
+DOCKER_COMPOSE_VERSION=$(curl -s https://api.github.com/repos/docker/compose/releases/latest | grep 'tag_name' | cut -d\" -f4)
+
+# 下载最新版本的 docker-compose 二进制文件：
+sudo curl -L "https://github.com/docker/compose/releases/download/$DOCKER_COMPOSE_VERSION/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
+
+# 设置执行权限：
+sudo chmod +x /usr/local/bin/docker-compose
+
+# 验证安装：
+docker-compose --version
+> Docker Compose version v2.28.1
+
+```
+
+## 检查docker是否启动
+
+```bash
+
+sudo systemctl status docker
+
+# 如果未启动，启动docker 服务
+sudo systemctl start docker
+
+```
+
+步骤 1：创建 Docker 组（如果尚未存在）
+首先，检查系统是否已有 Docker 组，如果没有，则创建一个。
+
+```bash
+sudo groupadd docker
+```
+
+步骤 2：将用户添加到 Docker 组
+将当前用户添加到 Docker 组中。请替换 yourusername 为你的用户名，通常是执行以下命令的用户。
+
+```bash
+sudo usermod -aG docker $USER
+```
+
+步骤 3：重新登录
+用户需要重新登录以使更改生效。你可以注销并重新登录，或者使用以下命令重新加载组成员身份：
+
+```bash
+newgrp docker
+```
+
+步骤 4：验证权限
+再次检查 Docker 版本，确保权限问题已经解决。
+
+```bash
+docker version
+```
+
+
+
+
 
 ## [选项] 如果是linux系统
 [建议先独立创建一个用户](https://github.com/ArtisanCloud/BrainX/wiki/服务器Ubuntu环境安装)，比如brainx
 
+
+```bash
+#查看系统是什么架构
+uname -m
+```
 
 ## docker启动包
 
