@@ -1,5 +1,10 @@
 # BrainX首页介绍
 
+
+![alt text](images/home.png)
+
+![alt text](images/chat.png)
+
 [项目说明文档](https://github.com/ArtisanCloud/BrainX/wiki/项目说明文档)
 
 [本地开发安装使用](https://github.com/ArtisanCloud/BrainX/wiki/本地开发安装使用)

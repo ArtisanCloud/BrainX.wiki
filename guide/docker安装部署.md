@@ -2,6 +2,16 @@
 
 # 请确保你的服务器能够访问到Docker服务器，否则后面的流程走不通
 
+## 私有化Docker服务器
+https://lework.github.io/2020/06/11/workers/
+使用 Cloudflare Workers 加速镜像下载
+
+https://github.com/cmliu/CF-Workers-docker.io 这是github源码
+
+https://www.cnblogs.com/KubeExplorer/p/18264358 这是教程
+
+
+
 ## 安装Docker
 
 ```bash
