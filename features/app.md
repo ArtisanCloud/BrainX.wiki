@@ -1,1 +1,1 @@
-![alt text](../images/chat.png)
+![alt text](/images/chat.png)
