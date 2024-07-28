@@ -5,6 +5,8 @@
 
 ![alt text](images/chat.png)
 
+[功能介绍](https://github.com/ArtisanCloud/BrainX/wiki/index)
+
 [项目说明文档](https://github.com/ArtisanCloud/BrainX/wiki/项目说明文档)
 
 [本地开发安装使用](https://github.com/ArtisanCloud/BrainX/wiki/本地开发安装使用)
