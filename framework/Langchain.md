@@ -4,6 +4,12 @@
 * [官方教程](https://python.langchain.com/docs/get_started/introduction/)
 * [history](https://github.com/langchain-ai/langchain/discussions/16582)
 
+
+* [Indexing](https://python.langchain.com/v0.2/docs/how_to/indexing/)
+
+* [PGVector](https://python.langchain.com/v0.2/docs/integrations/vectorstores/pgvector/)
+
+
 ## tool
 
 * [Web Browser Tool
