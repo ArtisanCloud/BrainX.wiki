@@ -3,7 +3,9 @@
 
 ![alt text](images/home.png)
 
+![alt text](images/code-chat.jpg)
 ![alt text](images/chat.png)
+
 
 [功能介绍](https://github.com/ArtisanCloud/BrainX/wiki/index)
 
