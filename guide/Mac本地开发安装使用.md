@@ -79,13 +79,14 @@ poetry shell
 
 # 复制etc/alembic.example.ini 成 etc/alembic.ini
 > cp etc/alembic.example.ini etc/alembic.ini
-
+```
 
 请对照核心的几个配置
 
+```json
 {
 server:
-    project_name: "BrainX"
+  project_name: "BrainX"
 
 database:
   dsn: "postgresql+asyncpg://user:pass@127.0.0.1:5432/brain_x"
@@ -101,8 +102,8 @@ agent:
     use_jsonb: True
 
 cache:
-    redis:
-      url: redis://localhost:6379/0
+  redis:
+  url: redis://localhost:6379/0
 
 storage:
   driver: "minio"
