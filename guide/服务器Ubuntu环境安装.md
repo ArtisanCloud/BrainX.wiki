@@ -1,11 +1,11 @@
-# 开发部署，安装的Python环境
+# 开发部署，安装的 Python 环境
 
-## 以下以ubuntu 20.04 +为例
+## 以下以 ubuntu 20.04 +为例
 
-### Conda环境安装
-
+### Conda 环境安装
 
 建议先独立创建一个用户
+
 ```
 # 创建新用户
 sudo adduser brainx
@@ -34,7 +34,7 @@ rm -rf ~/miniconda3/miniconda.sh
 
 ```
 
-当conda安装完后，初始化一下
+当 conda 安装完后，初始化一下
 
 ```
 echo $SHELL
@@ -46,6 +46,7 @@ echo $SHELL
 ~/miniconda3/bin/conda init zsh
 
 ```
+
 可能需要重新打开一个终端
 
 ```
@@ -55,7 +56,6 @@ conda env list
 base                  *  ~/miniconda3
 
 ```
-
 
 下一步
 
@@ -72,12 +72,11 @@ Python 3.12.1
 
 ```
 
-
 ## Poetry 项目包版本管理
 
-基于当前conda的env，我们可以用poetry来操作依赖包
+基于当前 conda 的 env，我们可以用 poetry 来操作依赖包
 
-```shell 
+```shell
 # 然后基于当前激活的conda env，安装poetry
 pip install poetry==1.8.2
 
@@ -92,38 +91,33 @@ poetry shell
 
 ```
 
-
-## Alembic数据库迁移版本配置
+## Alembic 数据库迁移版本配置
 
 ```shell
 cp alembic.ini.example alembic.ini
 ```
+
 修改配置
 将{xxx}换成你的配置信息
 
 sqlalchemy.url = postgresql://{username}:{password}@localhost/{brain_x}
 
-
-
 ## Ollama
 
 [ollama install](https://ollama.com/download)
 
-
-* [linux](https://github.com/ollama/ollama/blob/main/docs/linux.md)
+- [linux](https://github.com/ollama/ollama/blob/main/docs/linux.md)
 
 ```
 curl -fsSL https://ollama.com/install.sh | sh
 ```
+
 ```
 # 查看日志
 journalctl -fu ollama
 ```
 
-
-
-
-# 启动项目
+# 启动后端项目
 
 ```shell
 
@@ -133,3 +127,25 @@ nohup uvicorn app.main:app --host 0.0.0.0 --port 8000 &
 ```
 
 # 启动前端项目
+
+```
+cd {your/project/dir}/BrainX/frontend
+```
+
+## 复制环境变量文件.env
+
+```
+cp .env.example .env
+```
+
+## 安装依赖包
+
+```
+npm install
+```
+
+## 启动
+
+```
+npm run dev
+```
