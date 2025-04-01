@@ -24,8 +24,8 @@ cd BrainX/backend
 ### Mac 安装
 
 ```
-# 直接homebrew
-brew install conda
+请到官网安装conda工具：
+https://www.anaconda.com/docs/getting-started/getting-started
 
 conda env list
 # conda environments:
