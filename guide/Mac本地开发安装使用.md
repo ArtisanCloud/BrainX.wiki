@@ -119,35 +119,6 @@ storage:
 
 ```
 
-## Alembic 数据库迁移版本配置
-
-修改配置
-将{xxx}换成你的配置信息
-
-sqlalchemy.url = postgresql://{username}:{password}@localhost/{brain_x}
-
-### 需要创建新的表
-
-```shell
-# 比如需要添加一个MediaResource对象
-alembic revision -m "Add MediaResource model"
-
-# migrate 你的定义
-alembic upgrade head
-# 或者
-alembic upgrade <revision_number>
-
-# 执行的时候，输出sql语句
-alembic upgrade head --sql
-
-# 撤回一步
-alembic downgrade -1
-
-# 撤回到base，慎用，特别是表里有你自己的业务数据，请先备份数据库
-alembic downgrade base
-
-```
-
 ## 安装 postgres
 
 ```
@@ -162,6 +133,18 @@ createdb -U postgres apqp
 ```
 
 ### 安装 PGVector
+
+```
+#进去psql
+psql -u postgres
+
+# 启动
+CREATE EXTENSION IF NOT EXISTS vector;
+
+#查看插件
+SELECT * FROM pg_extension WHERE extname = 'vector';
+
+```
 
 ## Ollama
 
